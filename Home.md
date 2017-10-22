@@ -1,5 +1,6 @@
 # Setup for Visual Studio Code with ESP8266
 
+    !Order is important install Arduino first (it will reduce your problems)
 * Install the right Arduino from https://www.arduino.cc/en/Main/Software
 * Have a look on 32 or/and 64 Bit
 
